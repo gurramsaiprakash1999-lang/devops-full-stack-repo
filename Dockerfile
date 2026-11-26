@@ -1,4 +1,4 @@
-FROM openjdk:25-slim
+FROM eclipse-temurin:21-jre-alpine
 WORKDIR /app
 COPY target/paypulse-aws-app-1.0.0.jar app.jar
 EXPOSE 8081
