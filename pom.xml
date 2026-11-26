@@ -17,10 +17,9 @@
 
     <properties>
         <java.version>25</java.version>
-        <maven.compiler.source>25</maven.compiler.source>
-        <maven.compiler.target>25</maven.compiler.target>
+        <maven.compiler.release>21</maven.compiler.release>
         <aws.sdk.version>2.25.0</aws.sdk.version>
-        <asm.version>9.7.1</asm.version>
+        <asm.version>9.8</asm.version>
     </properties>
 
     <dependencyManagement>
@@ -48,7 +47,7 @@
             <groupId>software.amazon.awssdk</groupId>
             <artifactId>dynamodb</artifactId>
         </dependency>
-        <!-- ASM 9.7.1 for Java 25 Bytecode support -->
+        <!-- ASM 9.8 for Java 25 support -->
         <dependency>
             <groupId>org.ow2.asm</groupId>
             <artifactId>asm</artifactId>
@@ -61,10 +60,9 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.13.0</version>
+                <version>3.14.1</version>
                 <configuration>
-                    <source>25</source>
-                    <target>25</target>
+                    <release>21</release>
                 </configuration>
                 <dependencies>
                     <dependency>
